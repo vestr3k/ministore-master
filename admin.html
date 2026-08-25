@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>MiniStore Admin</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div id="loginPage">
+
+  <div class="admin-box">
+
+    <h1>?? MiniStore Admin</h1>
+
+    <br>
+
+    <input
+      id="email"
+      type="email"
+      placeholder="Email"
+    >
+
+    <input
+      id="password"
+      type="password"
+      placeholder="Password"
+    >
+
+    <button onclick="login()">
+      Login
+    </button>
+
+    <p id="loginError"></p>
+
+  </div>
+
+</div>
+
+
+<div id="dashboard" style="display:none">
+
+  <header class="store-header">
+
+    <h1>??? MiniStore Admin</h1>
+
+    <button onclick="logout()">
+      Logout
+    </button>
+
+  </header>
+
+
+  <main class="admin">
+
+    <section>
+
+      <h2>? Add Product</h2>
+
+      <input
+        id="productName"
+        placeholder="Product name"
+      >
+
+      <input
+        id="productPrice"
+        type="number"
+        placeholder="Price"
+      >
+
+      <input
+        id="productCategory"
+        placeholder="Category"
+      >
+
+      <textarea
+        id="productDescription"
+        placeholder="Description"
+      ></textarea>
+
+      <input
+        id="productImage"
+        type="file"
+        accept="image/*"
+      >
+
+      <button onclick="addProduct()">
+        Add Product
+      </button>
+
+    </section>
+
+
+    <hr>
+
+
+    <section>
+
+      <h2>?? Products</h2>
+
+      <div id="adminProducts"></div>
+
+    </section>
+
+
+    <hr>
+
+
+    <section>
+
+      <h2>?? Store Settings</h2>
+
+      <input
+        id="settingName"
+        placeholder="Store name"
+      >
+
+      <input
+        id="settingHero"
+        placeholder="Hero message"
+      >
+
+      <input
+        id="settingWhatsapp"
+        placeholder="WhatsApp number e.g. 628123456789"
+      >
+
+      <input
+        id="settingLogo"
+        type="file"
+        accept="image/*"
+      >
+
+      <button onclick="saveSettings()">
+        Save Settings
+      </button>
+
+    </section>
+
+
+    <hr>
+
+
+    <section>
+
+      <h2>?? Orders</h2>
+
+      <div id="orders"></div>
+
+    </section>
+
+  </main>
+
+</div>
+
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>

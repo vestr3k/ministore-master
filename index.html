@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MiniStore</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="store-header">
+
+  <div class="brand">
+    <img id="storeLogo" src="" alt="Logo">
+    <h1 id="storeName">MiniStore</h1>
+  </div>
+
+  <button class="cart-button" onclick="toggleCart()">
+    ?? Cart
+    <span id="cartCount">0</span>
+  </button>
+
+</header>
+
+
+<main>
+
+  <section class="hero">
+    <h2 id="heroTitle">Welcome to our store ???</h2>
+    <p>Find something you love.</p>
+  </section>
+
+
+  <section class="controls">
+
+    <input
+      type="text"
+      id="search"
+      placeholder="?? Search products..."
+    >
+
+    <div id="categories" class="categories"></div>
+
+  </section>
+
+
+  <section>
+
+    <div id="products" class="products">
+
+      <p>Loading products...</p>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- CART -->
+
+<div id="cartOverlay" class="overlay">
+
+  <div class="cart">
+
+    <div class="cart-header">
+      <h2>?? Your Cart</h2>
+
+      <button onclick="toggleCart()">?</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+
+      <strong>Total</strong>
+
+      <strong id="cartTotal">
+        Rp 0
+      </strong>
+
+    </div>
+
+    <button
+      class="whatsapp-button"
+      onclick="checkoutWhatsApp()"
+    >
+      ?? Order through WhatsApp
+    </button>
+
+  </div>
+
+</div>
+
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
